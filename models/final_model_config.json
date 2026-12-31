@@ -1,0 +1,30 @@
+{
+    "model_name": "XGBoost",
+    "model_file": "xgboost_final.joblib",
+    "target": "Machine failure",
+    "features": [
+        "Type",
+        "Air temperature [K]",
+        "Process temperature [K]",
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Tool wear [min]"
+    ],
+    "categorical_features": [
+        "Type"
+    ],
+    "numeric_features": [
+        "Air temperature [K]",
+        "Process temperature [K]",
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Tool wear [min]"
+    ],
+    "threshold": 0.8,
+    "threshold_selection_metric": "validation F1-score",
+    "random_state": 2026,
+    "test_size": 0.2,
+    "validation_size_within_development": 0.2,
+    "positive_class": 1,
+    "negative_class": 0
+}
